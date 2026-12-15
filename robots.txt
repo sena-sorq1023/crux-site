@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /aboutinvi.html
+Disallow: /2027/
 Sitemap: https://crux-project.senastudio.jp/sitemap.xml
