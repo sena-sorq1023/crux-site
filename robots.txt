@@ -3,4 +3,5 @@ Allow: /
 Disallow: /aboutinvi.html
 Disallow: /2027/
 Disallow: /japanopen2027/
+Disallow: /draft-me26/
 Sitemap: https://crux-project.senastudio.jp/sitemap.xml
